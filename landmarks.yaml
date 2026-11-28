@@ -223,3 +223,8 @@
     x: 0
     y: 110
     z: -50000
+- name: Gara-Daha
+  location:
+    x: -2410
+    y: 166
+    z: 5790
