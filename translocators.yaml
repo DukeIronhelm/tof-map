@@ -2664,7 +2664,7 @@
 - name: PV Island 1
   desc: ""
   origin:
-	x: 871
+    x: 871
     y: 57
     z: 14738
   destination:
@@ -2675,7 +2675,7 @@
 - name: PV Island 2
   desc: ""
   origin:
-	x: 879
+    x: 879
     y: 38
     z: 14809
   destination:
@@ -2686,7 +2686,7 @@
 - name: PV Island 3
   desc: "Pink marble, Lead"
   origin:
-	x: 849
+    x: 849
     y: 89
     z: 14809
   destination:
@@ -2697,7 +2697,7 @@
 - name: PV Island 4
   desc: ""
   origin:
-	x: 901
+    x: 901
     y: 33
     z: 14807
   destination:
@@ -2708,7 +2708,7 @@
 - name: Duke PV 1
   desc: ""
   origin:
-	x: 16492
+    x: 16492
     y: 36
     z: 11404
   destination:
@@ -2719,7 +2719,7 @@
 - name: Duke PV 2
   desc: ""
   origin:
-	x: 18079
+    x: 18079
     y: 89
     z: 18886
   destination:
@@ -2730,7 +2730,7 @@
 - name: Duke PV 3
   desc: ""
   origin:
-	x: 9727
+    x: 9727
     y: 71
     z: 19182
   destination:
@@ -2741,7 +2741,7 @@
 - name: Duke PV 4
   desc: ""
   origin:
-	x: 18455
+    x: 18455
     y: 68
     z: 18634
   destination:
@@ -2752,7 +2752,7 @@
 - name: Duke PV 5
   desc: ""
   origin:
-	x: 6101
+    x: 6101
     y: 39
     z: 25426
   destination:
@@ -2763,7 +2763,7 @@
 - name: Duke PV 6
   desc: ""
   origin:
-	x: 13093
+    x: 13093
     y: 25
     z: 20164
   destination:
@@ -2774,7 +2774,7 @@
 - name: Duke PV 7
   desc: ""
   origin:
-	x: 19884
+    x: 19884
     y: 47
     z: 13634
   destination:
@@ -2785,7 +2785,7 @@
 - name: Duke PV 8
   desc: ""
   origin:
-	x: 17225
+    x: 17225
     y: 11
     z: 26123
   destination:
@@ -2796,7 +2796,7 @@
 - name: Duke South 1
   desc: ""
   origin:
-	x: -16020
+    x: -16020
     y: 26
     z: 43803
   destination:
@@ -2807,7 +2807,7 @@
 - name: Duke South 2
   desc: ""
   origin:
-	x: -9354
+    x: -9354
     y: 41
     z: 51800
   destination:
