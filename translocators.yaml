@@ -131,17 +131,6 @@
     y: 33
     z: 11
   color: ""
-- name: Choopsie TL 1
-  desc:
-  origin:
-    x: 182
-    y: 1
-    z: 2813
-  destination:
-    x: 10673
-    y: 1
-    z: 14661
-  color: ""
 - name: Cap TL 1
   desc:
   origin:
@@ -677,7 +666,7 @@
     x: 8507
     y: 55
     z: 30692
-  color: ""
+  color: Pink
 - name: Lantern Reef North
   desc: "Best stop for Tournesol"
   origin:
@@ -688,7 +677,7 @@
     x: 3562
     y: 35
     z: 16492
-  color: ""
+  color: Pink
 - name: Lantern Reef West
   desc: ""
   origin:
@@ -1018,7 +1007,7 @@
     x: 5438
     y: 28
     z: 8045
-  color: ""
+  color: Yellow
 - name: Fruit TL 4B
   desc: "No surface access at origin or destination"
   origin:
@@ -1029,7 +1018,7 @@
     x: 10665
     y: 23
     z: 14661
-  color: ""
+  color: Yellow
 - name: Fruit TL 4C
   desc: "Ladder to surface at destination"
   origin:
@@ -1040,7 +1029,7 @@
     x: 13555
     y: 34
     z: 19514
-  color: ""
+  color: Yellow
 - name: Fruit TL 5A
   desc: "Ladder to surface at origin, no surface access at destination. Passage to
     Fruit TL 6A"
@@ -1283,7 +1272,7 @@
     x: 15007
     y: 12
     z: 5003
-  color: Blue
+  color: ""
 - name: Scholar's Wake East
   desc: ""
   origin:
@@ -2046,28 +2035,6 @@
     y: 113
     z: -9919
   color: ""
-- name: PV island 3
-  desc: "Pink marble for free"
-  origin:
-    x: 878
-    y: 38
-    z: 14809
-  destination:
-    x: 5176
-    y: 25
-    z: 9910
-  color: ""
-- name: PV island 3
-  desc: "Lead"
-  origin:
-    x: 878
-    y: 38
-    z: 14809
-  destination:
-    x: -6008
-    y: 21
-    z: 20186
-  color: ""
 - name: PV cont 1
   desc: "unknown"
   origin:
@@ -2353,7 +2320,7 @@
     x: 817
     y: 68
     z: 31228
-  color: ""
+  color: DarkSeaGreen
 - name: MM ??? castle 2-1
   desc: ""
   origin:
@@ -2364,7 +2331,7 @@
     x: -6840
     y: 87
     z: 37450
-  color: ""
+  color: DarkSeaGreen
 - name: MM ??? castle 2-2
   desc: "Hidden in the tower"
   origin:
@@ -2375,7 +2342,7 @@
     x: -13595
     y: 77
     z: 45289
-  color: ""
+  color: DarkSeaGreen
 - name: MM ??? castle 2-3
   desc: ""
   origin:
@@ -2650,3 +2617,201 @@
     y: 91
     z: 5910
   color: ""
+- name: Gara-Daha PC1
+  desc: ""
+  origin:
+    x: -2287
+    y: 103
+    z: 5795
+  destination:
+    x: -9413
+    y: 14
+    z: 1285
+  color: ""
+- name: Gara-Daha PC2
+  desc: ""
+  origin:
+    x: -2281
+    y: 103
+    z: 5826
+  destination:
+    x: -3412
+    y: 108
+    z: 11353
+  color: ""
+- name: Gara-Daha T2
+  desc: ""
+  origin:
+    x: -2519
+    y: 179
+    z: 5696
+  destination:
+    x: -4739
+    y: 84
+    z: 6241
+  color: ""
+- name: Gara-Daha T1
+  desc: ""
+  origin:
+    x: -2508
+    y: 179
+    z: 5697
+  destination:
+    x: -4699
+    y: 13
+    z: 2995
+  color: ""
+- name: PV Island 1
+  desc: ""
+  origin:
+	x: 871
+    y: 57
+    z: 14738
+  destination:
+    x: 7187
+    y: 12
+    z: 14197
+  color: ""
+- name: PV Island 2
+  desc: ""
+  origin:
+	x: 879
+    y: 38
+    z: 14809
+  destination:
+    x: 5176
+    y: 25
+    z: 9911
+  color: ""
+- name: PV Island 3
+  desc: "Pink marble, Lead"
+  origin:
+	x: 849
+    y: 89
+    z: 14809
+  destination:
+    x: -6007
+    y: 21
+    z: 20186
+  color: ""
+- name: PV Island 4
+  desc: ""
+  origin:
+	x: 901
+    y: 33
+    z: 14807
+  destination:
+    x: 8549
+    y: 111
+    z: 19183
+  color: ""
+- name: Duke PV 1
+  desc: ""
+  origin:
+	x: 16492
+    y: 36
+    z: 11404
+  destination:
+    x: 8561
+    y: 105
+    z: 19211
+  color: ""
+- name: Duke PV 2
+  desc: ""
+  origin:
+	x: 18079
+    y: 89
+    z: 18886
+  destination:
+    x: 16494
+    y: 37
+    z: 11378
+  color: ""
+- name: Duke PV 3
+  desc: ""
+  origin:
+	x: 9727
+    y: 71
+    z: 19182
+  destination:
+    x: 16548
+    y: 53
+    z: 11352
+  color: ""
+- name: Duke PV 4
+  desc: ""
+  origin:
+	x: 18455
+    y: 68
+    z: 18634
+  destination:
+    x: 13297
+    y: 54
+    z: 19644
+  color: ""
+- name: Duke PV 5
+  desc: ""
+  origin:
+	x: 6101
+    y: 39
+    z: 25426
+  destination:
+    x: 13189
+    y: 22
+    z: 20056
+  color: ""
+- name: Duke PV 6
+  desc: ""
+  origin:
+	x: 13093
+    y: 25
+    z: 20164
+  destination:
+    x: 19911
+    y: 57
+    z: 13614
+  color: ""
+- name: Duke PV 7
+  desc: ""
+  origin:
+	x: 19884
+    y: 47
+    z: 13634
+  destination:
+    x: 15227
+    y: 99
+    z: 20822
+  color: ""
+- name: Duke PV 8
+  desc: ""
+  origin:
+	x: 17225
+    y: 11
+    z: 26123
+  destination:
+    x: 9687
+    y: 54
+    z: 19227
+  color: ""
+- name: Duke South 1
+  desc: ""
+  origin:
+	x: -16020
+    y: 26
+    z: 43803
+  destination:
+    x: -13683
+    y: 81
+    z: 45385
+  color: ""
+- name: Duke South 2
+  desc: ""
+  origin:
+	x: -9354
+    y: 41
+    z: 51800
+  destination:
+    x: -13625
+    y: 75
+    z: 45039
+  color: DarkSeaGreen
